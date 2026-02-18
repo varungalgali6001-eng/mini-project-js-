@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📚 E-Library</h1>
+
+  <div class="box">
+    <h2>Add Book</h2>
+    <input type="text" id="title" placeholder="Enter Book Title">
+    <input type="text" id="author" placeholder="Enter Author Name">
+    <button id="addBtn">Add Book</button>
+  </div>
+
+  <div class="box">
+    <h2>Delete Book</h2>
+    <input type="text" id="deleteId" placeholder="Enter Book ID">
+    <button id="deleteBtn" class="danger">Delete Book</button>
+  </div>
+
+  <div class="box">
+    <h2>Search Book</h2>
+    <input type="text" id="searchKey" placeholder="Search by title or author">
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <div class="box">
+    <h2>Book List</h2>
+    <p id="message">Ready...</p>
+    <div id="list"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
